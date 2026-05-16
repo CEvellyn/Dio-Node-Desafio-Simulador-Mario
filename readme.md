@@ -1,4 +1,4 @@
-<h1>Desafio de projeto do Felipão: Mario Kart.JS</h1>
+<h1>Desafio da Dio: Mario Kart.JS</h1>
 
   <table>
         <tr>
@@ -7,7 +7,15 @@
             </td>
             <td>
                 <b>Objetivo:</b>
-                <p>Mario Kart é uma série de jogos de corrida desenvolvida e publicada pela Nintendo. Nosso desafio será criar uma lógica de um jogo de vídeo game para simular corridas de Mario Kart, levando em consideração as regras e mecânicas abaixo.</p>
+                <p>Simulador de corrida, inspirado no Mário Kart, eleito umdos melhoresjogos dos anos 90.
+                através desse artifício lúdico,com personagens que marcaram história, aprenderemos aplicações em javaScript, usando o NodeJs, aprofundaremos os conceitos de:   
+                                . Objetos
+                                .  Funções assíncronas (async/await)
+                                . Estruturas condicionais 
+                                . Loops 
+                                . Manipulação de números aleatórios
+                                . Lógica de programação
+                                . Simulação de Jogo</p>
             </td>
         </tr>
     </table>
@@ -76,7 +84,8 @@
 
 <p></p>
 
-<h3>🕹️ Regras & mecânicas:</h3>
+<h3>🕹️ Regras & m
+ecânicas:</h3>
 
 <b>Jogadores:</b>
 
